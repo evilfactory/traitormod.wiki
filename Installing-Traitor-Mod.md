@@ -9,6 +9,7 @@
 
 ### Extra
 
+If the mod keeps deleting itself, delete the file filelist.xml, it should fix it.
 You may want to copy the configuration files from your old game so you don't loose your ban list and server configuration.
 
 ## Configuration
