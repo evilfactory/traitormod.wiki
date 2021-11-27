@@ -1,6 +1,6 @@
 ## Instructions
 1. Follow this [guide](https://github.com/evilfactory/Barotrauma-lua-attempt/wiki/Installing-Lua-For-Barotrauma) first if you haven't
-2. Download [Latest version of the Traitor Mod](https://github.com/evilfactory/Traitor-Mod/releases/download/v1.4/traitormod.zip)
+2. Clone the repository (click in Code and click Download)
 3. Extract the zip file into the Mods folder of barotrauma_lua
 
 ![](https://cdn.discordapp.com/attachments/799752463619325968/870009646000271400/unknown.png)
